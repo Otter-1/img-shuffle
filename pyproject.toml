@@ -1,0 +1,22 @@
+[project]
+name = "img-shuffle"
+version = "0.1.0"
+description = "Morph one image into another by optimally reassigning its blocks to match the target's color layout."
+readme = "README.md"
+authors = [
+    { name = "Otter_3", email = "anouarhabiballah5@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pillow>=10.0",
+    "scipy>=1.14",
+    "scikit-image>=0.24",
+]
+
+[project.scripts]
+img-shuffle = "img_shuffle:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
